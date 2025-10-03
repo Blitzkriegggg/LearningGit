@@ -1,0 +1,92 @@
+
+
+let a;
+let rows, columns;
+
+function choice()
+{
+
+a=Number(prompt("Enter your choice 1 for increment printing and 2 for decrement printing:"));
+}
+
+function input()
+{
+ rows=Number(prompt("Enter the number of rows:"));
+ 
+ columns=Number(prompt("Enter the number of columns:"));
+}
+
+function starprinting01() {
+  for (let i = 1; i <= rows; i++) { 
+    let line = "";
+    for (let j = 0; j < i; j++) { // changed <= to <
+      line += "*";
+    }
+    console.log(line);
+  }
+}
+
+function starprinting02() {
+  for (let i = 1; i <= rows; i++) { 
+    let line = "";
+    for (let j = columns; j >= i; j--) { // keeps correct star count for decrement
+      line += "*";
+    }
+    console.log(line);
+  }
+}
+
+  
+ 
+  choice();
+  
+   if(a===1)
+   {
+       input();
+       starprinting01();
+   }
+   
+   else if(a===2)
+   {
+       input();
+       starprinting02();
+   }
+   else 
+   {
+       console.log("You are requesting for the wrong pattern");
+   }
+   
+   let c;
+ c=Number(prompt("Do you want to want to repeat press 1 for repeating and 2 for exitting :"));
+   if(c===1)
+   {
+    if(a===1)
+   {
+       input();
+       starprinting01();
+   }
+   
+   else if(a===2)
+   {
+       input();
+       starprinting02();
+   }
+   else 
+   {
+      console.log("You are requesting for the wrong pattern");
+   }   
+   }
+   else if(c===2)
+   {
+       console.log("Thankyou for giving our program a shot");
+       console.log("\n");
+       console.log("Program ended sucessfully");
+   }
+   else
+   {
+       console.log("Invalid number");
+   }
+   
+ 
+  
+ 

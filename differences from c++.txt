@@ -1,0 +1,8 @@
+
+// no header file 
+//program is executed line by line from top to bottom
+//let is datatype of everything
+//console.log is used for printing anything on screen
+//keyword function is used to declare function 
+//semicolons are used at end of every statement 
+//condtional sttements and loops have same syntax 
